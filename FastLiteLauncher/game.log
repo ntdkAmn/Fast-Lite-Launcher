@@ -1,0 +1,42 @@
+[11:47:36] [Client thread/INFO]: Setting user: aman
+[11:47:36] [Client thread/INFO]: (Session ID is token::cea5718b-7afd-396a-8bf6-e30b578d8afc)
+[11:47:37] [Client thread/INFO]: LWJGL Version: 2.9.4
+[11:47:37] [Client thread/INFO]: Reloading ResourceManager: Default
+[11:47:38] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[11:47:38] [Thread-6/INFO]: Initializing LWJGL OpenAL
+[11:47:38] [Thread-6/INFO]: (The LWJGL binding of OpenAL.  For more information, see http://www.lwjgl.org)
+[11:47:39] [Thread-6/INFO]: OpenAL initialized.
+[11:47:39] [Sound Library Loader/INFO]: Sound engine started
+[11:47:39] [Client thread/INFO]: Created: 512x512 textures-atlas
+[11:47:47] [Client thread/INFO]: Deleting level New World
+[11:47:47] [Client thread/INFO]: Attempt 1...
+[11:47:49] [Client thread/INFO]: Deleting level New World-
+[11:47:49] [Client thread/INFO]: Attempt 1...
+[11:47:52] [Server thread/INFO]: Starting integrated minecraft server version 1.8.9
+[11:47:52] [Server thread/INFO]: Generating keypair
+[11:47:52] [Server thread/INFO]: Converting map!
+[11:47:52] [Server thread/INFO]: Scanning folders...
+[11:47:52] [Server thread/INFO]: Total conversion count is 0
+[11:47:52] [Server thread/INFO]: Preparing start region for level 0
+[11:47:53] [Server thread/INFO]: Preparing spawn area: 12%
+[11:47:54] [Server thread/INFO]: Preparing spawn area: 25%
+[11:47:55] [Server thread/INFO]: Preparing spawn area: 40%
+[11:47:56] [Server thread/INFO]: Preparing spawn area: 54%
+[11:47:57] [Server thread/INFO]: Preparing spawn area: 70%
+[11:47:58] [Server thread/INFO]: Preparing spawn area: 85%
+[11:47:59] [Server thread/INFO]: Changing view distance to 2, from 10
+[11:47:59] [Server thread/INFO]: aman[local:E:a92eda0e] logged in with entity id 308 at (229.5, 70.0, 246.5)
+[11:47:59] [Server thread/INFO]: aman joined the game
+[11:48:29] [Server thread/INFO]: Saving and pausing game...
+[11:48:29] [Server thread/INFO]: Saving chunks for level 'New World'/Overworld
+[11:48:30] [Server thread/INFO]: Saving chunks for level 'New World'/Nether
+[11:48:30] [Server thread/INFO]: Saving chunks for level 'New World'/The End
+[11:48:31] [Client thread/INFO]: Stopping!
+[11:48:31] [Client thread/INFO]: SoundSystem shutting down...
+[11:48:31] [Server thread/INFO]: Stopping server
+[11:48:31] [Server thread/INFO]: Saving players
+[11:48:31] [Server thread/INFO]: Saving worlds
+[11:48:31] [Server thread/INFO]: Saving chunks for level 'New World'/Overworld
+[11:48:31] [Server thread/INFO]: Saving chunks for level 'New World'/Nether
+[11:48:31] [Server thread/INFO]: Saving chunks for level 'New World'/The End
+[11:48:31] [Client thread/WARN]: Author: Paul Lamb, www.paulscode.com
